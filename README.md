@@ -4,13 +4,14 @@ I work on business operations and strategy. This space collects small tools for 
 
 ## Projects
 
+- [CSV Change Reviewer](https://github.com/wnwogks10-sketch/csv-change-reviewer): compare local CSV files by key columns, review changed values and ambiguous IDs, and export results without uploading data.
 - [Pricing Scenario Lab](https://github.com/wnwogks10-sketch/pricing-scenario-lab): compare price changes and order-volume assumptions, with contribution-margin calculations and synthetic examples.
 - [JSON Result Inspector](https://github.com/wnwogks10-sketch/json-result-inspector): find explicit error flags in nested JSON and produce compact local reports.
 
 - [Local File Audit](https://github.com/wnwogks10-sketch/local-file-audit): inspect duplicate files by content hash and read UTF-8 text locally.
 - [PPTX Text Inventory](https://github.com/wnwogks10-sketch/pptx-text-inventory): extract slide text in presentation order, with speaker notes included only when requested.
 
-These projects use Python's standard library and include examples and tests. They were prepared with AI assistance; their READMEs describe scope and limitations. Sample data is synthetic.
+These projects run locally in a browser or use Python's standard library, and include examples and tests. They were prepared with AI assistance; their READMEs describe scope and limitations. Sample data is synthetic.
 
 ## Interests
 
