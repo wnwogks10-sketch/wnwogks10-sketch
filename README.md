@@ -1,0 +1,14 @@
+# Jaehan Joo
+
+I work on business operations and strategy. This space collects small tools for making assumptions explicit, checking results, and repeating useful workflows.
+
+## Projects
+
+- [Pricing Scenario Lab](https://github.com/wnwogks10-sketch/pricing-scenario-lab): compare price changes and order-volume assumptions, with contribution-margin calculations and synthetic examples.
+- [JSON Result Inspector](https://github.com/wnwogks10-sketch/json-result-inspector): find explicit error flags in nested JSON and produce compact local reports.
+
+Both projects use Python's standard library and include examples and tests. They were prepared with AI assistance; their READMEs describe scope and limitations. Sample data is synthetic.
+
+## Interests
+
+Business operations, pricing decisions, data quality, and practical workflow automation.
