@@ -7,7 +7,10 @@ I work on business operations and strategy. This space collects small tools for 
 - [Pricing Scenario Lab](https://github.com/wnwogks10-sketch/pricing-scenario-lab): compare price changes and order-volume assumptions, with contribution-margin calculations and synthetic examples.
 - [JSON Result Inspector](https://github.com/wnwogks10-sketch/json-result-inspector): find explicit error flags in nested JSON and produce compact local reports.
 
-Both projects use Python's standard library and include examples and tests. They were prepared with AI assistance; their READMEs describe scope and limitations. Sample data is synthetic.
+- [Local File Audit](https://github.com/wnwogks10-sketch/local-file-audit): inspect duplicate files by content hash and read UTF-8 text locally.
+- [PPTX Text Inventory](https://github.com/wnwogks10-sketch/pptx-text-inventory): extract slide text in presentation order, with speaker notes included only when requested.
+
+These projects use Python's standard library and include examples and tests. They were prepared with AI assistance; their READMEs describe scope and limitations. Sample data is synthetic.
 
 ## Interests
 
