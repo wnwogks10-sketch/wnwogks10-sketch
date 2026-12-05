@@ -2,12 +2,15 @@
 
 I work on business operations and strategy. This space collects small tools for making assumptions explicit, checking results, and repeating useful workflows.
 
-## Projects
+## Featured project
+
+[CSV Change Reviewer](https://github.com/wnwogks10-sketch/csv-change-reviewer) compares two CSV versions by key columns and shows added, removed, and changed records. Try the [synthetic demo](https://wnwogks10-sketch.github.io/csv-change-reviewer/?demo=1) without preparing files, or [leave feedback](https://github.com/wnwogks10-sketch/csv-change-reviewer/issues/new?template=feedback.yml). Selected files are processed locally in the browser.
+
+## Other projects
 
 - [Meeting Action Review](https://github.com/wnwogks10-sketch/meeting-action-review): review meeting tasks, owners, and due dates against source notes, flag unclear fields, and save CSV or resumable JSON locally.
 - [Weekly CSV Report](https://github.com/wnwogks10-sketch/weekly-csv-report): summarize weekly sales and input costs, check missing dates, compare the previous week, and export local reports with reusable settings.
 - [CSV Input Checker](https://github.com/wnwogks10-sketch/csv-input-checker): check required values, types, ranges, allowed categories, and duplicate keys in a local CSV, with reusable rules and downloadable results.
-- [CSV Change Reviewer](https://github.com/wnwogks10-sketch/csv-change-reviewer): compare local CSV files by key columns, review changed values and ambiguous IDs, and export results without uploading data.
 - [Pricing Scenario Lab](https://github.com/wnwogks10-sketch/pricing-scenario-lab): compare price changes and order-volume assumptions, with contribution-margin calculations and synthetic examples.
 - [JSON Result Inspector](https://github.com/wnwogks10-sketch/json-result-inspector): find explicit error flags in nested JSON and produce compact local reports.
 
