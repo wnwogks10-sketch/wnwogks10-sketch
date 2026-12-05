@@ -4,6 +4,7 @@ I work on business operations and strategy. This space collects small tools for 
 
 ## Projects
 
+- [Meeting Action Review](https://github.com/wnwogks10-sketch/meeting-action-review): review meeting tasks, owners, and due dates against source notes, flag unclear fields, and save CSV or resumable JSON locally.
 - [Weekly CSV Report](https://github.com/wnwogks10-sketch/weekly-csv-report): summarize weekly sales and input costs, check missing dates, compare the previous week, and export local reports with reusable settings.
 - [CSV Input Checker](https://github.com/wnwogks10-sketch/csv-input-checker): check required values, types, ranges, allowed categories, and duplicate keys in a local CSV, with reusable rules and downloadable results.
 - [CSV Change Reviewer](https://github.com/wnwogks10-sketch/csv-change-reviewer): compare local CSV files by key columns, review changed values and ambiguous IDs, and export results without uploading data.
