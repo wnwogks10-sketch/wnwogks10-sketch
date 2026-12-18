@@ -8,7 +8,7 @@ I work on corporate development, M&A, and business operations. This space collec
 
 ## Other projects
 
-- [Pricing Scenario Lab](https://github.com/wnwogks10-sketch/pricing-scenario-lab): compare price changes and order-volume assumptions with contribution-margin calculations, and build DCF equity-value ranges that cross-check perpetuity-growth and exit-multiple terminal values. Synthetic examples only.
+- [Pricing Scenario Lab](https://github.com/wnwogks10-sketch/pricing-scenario-lab): compare price changes and order-volume assumptions with contribution-margin calculations, and build DCF equity-value ranges that cross-check perpetuity-growth and exit-multiple terminal values. Try the [price calculator](https://wnwogks10-sketch.github.io/pricing-scenario-lab/web/index.html) or the [valuation calculator](https://wnwogks10-sketch.github.io/pricing-scenario-lab/web/valuation.html) in a browser. Synthetic examples only.
 - [Meeting Action Review](https://github.com/wnwogks10-sketch/meeting-action-review): review meeting tasks, owners, and due dates against source notes, flag unclear fields, and save CSV or resumable JSON locally.
 - [Weekly CSV Report](https://github.com/wnwogks10-sketch/weekly-csv-report): summarize weekly sales and input costs, check missing dates, compare the previous week, and export local reports with reusable settings.
 - [CSV Input Checker](https://github.com/wnwogks10-sketch/csv-input-checker): check required values, types, ranges, allowed categories, and duplicate keys in a local CSV, with reusable rules and downloadable results.
