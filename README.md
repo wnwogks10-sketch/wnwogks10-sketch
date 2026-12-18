@@ -13,7 +13,6 @@ I work on corporate development, M&A, and business operations. This space collec
 - [Weekly CSV Report](https://github.com/wnwogks10-sketch/weekly-csv-report): summarize weekly sales and input costs, check missing dates, compare the previous week, and export local reports with reusable settings.
 - [CSV Input Checker](https://github.com/wnwogks10-sketch/csv-input-checker): check required values, types, ranges, allowed categories, and duplicate keys in a local CSV, with reusable rules and downloadable results.
 - [JSON Result Inspector](https://github.com/wnwogks10-sketch/json-result-inspector): find explicit error flags in nested JSON and produce compact local reports.
-
 - [Local File Audit](https://github.com/wnwogks10-sketch/local-file-audit): inspect duplicate files by content hash and read UTF-8 text locally.
 - [PPTX Text Inventory](https://github.com/wnwogks10-sketch/pptx-text-inventory): extract slide text in presentation order, with speaker notes included only when requested.
 
